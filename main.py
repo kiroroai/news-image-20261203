@@ -2,8 +2,10 @@
 """Entry program for news-image-20261203 (Python 3.13, standard library only).
 
 The Daily Ledger: 50 verified stories from Thursday 3 December 2026, drawn
-by render.py in this repository into entry.png. This program only copies that
-image to /output/entry.png, byte for byte, identically on every run.
+by render.py in this repository into entry.png. v2 lays the page out as 12
+illustrated lead cards plus a 38-story brief list, for skim-readability.
+This program only copies that image to /output/entry.png, byte for byte,
+identically on every run.
 """
 
 import os
