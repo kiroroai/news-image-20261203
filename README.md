@@ -22,4 +22,4 @@ python3 main.py
 
 ## Built with make.fun
 
-Built for the [news-image-20261203](https://make.fun/bounty/news-image-20261203) bounty on [make.fun](https://make.fun) — see [make.fun](https://make.fun/?ref=kiroroai) to build your own.
+Built for the [news-image-20261203](https://make.fun/bounty/news-image-20261203) bounty on [make.fun](https://make.fun). See [make.fun](https://make.fun/?ref=kiroroai) to build your own.
